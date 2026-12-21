@@ -1,0 +1,125 @@
+{
+  "title": "Privacy policy",
+  "sections": [
+    {
+      "title": "1. Summary",
+      "paragraphs": [
+        "Tumbuk keeps your health diary on your device. There are no accounts, ads or analytics, and we never receive your entries. This policy covers the Tumbuk app on iOS and Android."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "2. What Stays on Your Device",
+      "paragraphs": [
+        "Everything you record is stored only in the app’s private storage on your device:"
+      ],
+      "bullets": [
+        {
+          "emphasis": "Health entries:",
+          "text": "symptoms, foods, drinks and medications, feeling and energy scores, sleep, weight, period starts, cycle days, entry times and notes"
+        },
+        {
+          "emphasis": "Profile:",
+          "text": "your display name and an optional profile picture"
+        },
+        {
+          "emphasis": "Settings:",
+          "text": "what you track, appearance, formats, units and other preferences"
+        }
+      ],
+      "trailing": [
+        "We can’t see, access or recover any of it. Your entries are kept in an encrypted database whose key never leaves this device, on top of your device’s own security and screen lock. Android device backup is turned off for Tumbuk. On iOS, device or iCloud backups may include the database, but it can’t be read on another device, so export a backup to move your data."
+      ]
+    },
+    {
+      "title": "3. What Leaves Your Device",
+      "paragraphs": [
+        "Only these connections are made, and none of them carries your health entries, profile or exported files:"
+      ],
+      "bullets": [
+        {
+          "emphasis": "App updates (Expo):",
+          "text": "when the app opens, it checks for updates and sends the app version, platform and update channel"
+        },
+        {
+          "emphasis": "Policy and terms (GitHub Pages):",
+          "text": "when you open this policy or the terms of use, the app downloads their latest wording and the date it last changed. Nothing about you is sent"
+        },
+        {
+          "emphasis": "Subscriptions (RevenueCat):",
+          "text": "to check whether you have Premium, the app sends a random identifier created for this installation, your purchase status from the store, and the platform, app version and device model. It isn’t linked to your name or email"
+        },
+        {
+          "emphasis": "Purchases (App Store, Google Play):",
+          "text": "payments are handled entirely by the store under its own privacy policy. We never see your payment details"
+        },
+        {
+          "emphasis": "Crash reports (Sentry):",
+          "text": "store versions of the app send a report when it crashes or hits an error, with the error details, app version, operating system and device model. Console output is left out, so your entries can’t be attached"
+        },
+        {
+          "emphasis": "Files you share:",
+          "text": "backups and reports you export go only where you send them. Backups are encrypted with a password you choose, which we never see and can’t recover. Reports are not encrypted. Once sent, files are outside our control"
+        }
+      ],
+      "trailing": [
+        "Like any internet request, these reveal your IP address to the service, which may use it to estimate your country. The providers process this data for us, may do so outside your country (including in the United States) with the safeguards the law requires, and keep it only as long as they need to."
+      ]
+    },
+    {
+      "title": "4. How We Use It",
+      "paragraphs": [
+        "We use this limited technical data only to deliver app updates, provide the Premium you’ve bought, and fix crashes. That’s based on our agreement with you and our legitimate interest in an app that works. We don’t sell or share data, use it for advertising, or try to identify you."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "5. Device Permissions",
+      "paragraphs": [
+        "The app reaches your photos only when you choose a profile picture, and opens a file only when you pick a backup to import. It asks to send notifications only when you turn on reminders, which your device schedules itself. If you turn on app lock, it uses Face ID or your fingerprint to unlock; that check happens on your device and Tumbuk never sees your biometric data. Your PIN is stored only as a one-way hash in your device’s secure storage, and so are your recovery codes. It doesn’t use your camera, microphone, location, contacts or health apps."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "6. Your Control and Rights",
+      "paragraphs": ["You decide what happens to your data:"],
+      "bullets": [
+        {
+          "emphasis": null,
+          "text": "See, edit and delete entries, items and your profile in the app"
+        },
+        {
+          "emphasis": null,
+          "text": "Export a backup from Profile → Data & backup, or create a report from Insights"
+        },
+        {
+          "emphasis": null,
+          "text": "Erase everything from Profile → Data & backup → Delete all data, or by uninstalling the app"
+        }
+      ],
+      "trailing": [
+        "Because we hold none of your health data, we can’t access, correct or delete it for you. For data held by the services above, contact us and we’ll help you exercise your rights. You can also complain to your local data protection authority."
+      ]
+    },
+    {
+      "title": "7. Children",
+      "paragraphs": [
+        "Tumbuk isn’t meant for children under 16. If you believe a child is using it, contact us."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "8. Changes",
+      "paragraphs": [
+        "When this policy changes, we’ll point out significant changes in the app."
+      ],
+      "bullets": [],
+      "trailing": []
+    }
+  ],
+  "updatedAt": "2026-12-22"
+}

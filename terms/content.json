@@ -1,0 +1,98 @@
+{
+  "title": "Terms of use",
+  "sections": [
+    {
+      "title": "1. Agreement",
+      "paragraphs": [
+        "These terms govern your use of the Tumbuk app. By using it, you accept them and the Privacy Policy. If you don’t, please don’t use the app."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "2. Not Medical Advice",
+      "paragraphs": [
+        "Tumbuk is a personal diary. Insights and reports are statistical patterns calculated on your device from what you enter. They can be incomplete or wrong, and they aren’t medical advice, a diagnosis or a treatment recommendation.",
+        "Don’t start, stop or change a treatment, or delay getting care, because of the app. Talk to a qualified professional about your health, and in an emergency contact your local emergency services."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "3. Your Data",
+      "paragraphs": [
+        "Your data is stored only on your device, so keeping it safe is up to you:"
+      ],
+      "bullets": [
+        {
+          "emphasis": null,
+          "text": "Keep your device, and the data stored in the app, secure"
+        },
+        {
+          "emphasis": null,
+          "text": "Export backups regularly. We can’t recover data lost with a device, an uninstall or a deletion"
+        },
+        {
+          "emphasis": null,
+          "text": "Keep your PIN and recovery codes safe. If you lose both, we can’t unlock the app for you; the only way back in is to reinstall, which erases everything on that device"
+        },
+        {
+          "emphasis": null,
+          "text": "Know that importing a backup overwrites data on your device and can’t be undone in the app"
+        }
+      ],
+      "trailing": []
+    },
+    {
+      "title": "4. Premium",
+      "paragraphs": [
+        "Premium is sold through the App Store or Google Play as a monthly or yearly subscription, or as a one-time lifetime purchase. The price is shown before you buy.",
+        "Subscriptions renew automatically until you cancel in your store account at least 24 hours before the period ends. Cancelling keeps Premium until the end of the period you paid for. Refunds are handled by the store under its policies. A lifetime purchase lasts for as long as we offer the app."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "5. Use of the App",
+      "paragraphs": [
+        "We grant you a personal, non-transferable licence to use the app on devices you own or control. The app and its content belong to us. Use it lawfully, and don’t copy, resell, modify or reverse-engineer it except where the law allows."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "6. Changes to the App",
+      "paragraphs": [
+        "We may update, change or stop the app or its features at any time, including through automatic updates. Premium you’ve paid for stays available for the period you paid for."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "7. Warranty and Liability",
+      "paragraphs": [
+        "The app is provided “as is”, without warranties of any kind. To the extent the law allows, we aren’t liable for data loss, for decisions made using the app, its insights or reports, or for indirect losses, and our total liability is limited to what you paid us in the 12 months before the claim.",
+        "Nothing in these terms limits rights you have under consumer law that can’t be excluded."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "8. App Stores",
+      "paragraphs": [
+        "If you got Tumbuk from the App Store, Apple’s Standard End User License Agreement also applies. Apple and Google aren’t responsible for the app or its support."
+      ],
+      "bullets": [],
+      "trailing": []
+    },
+    {
+      "title": "9. Changes to These Terms",
+      "paragraphs": [
+        "When these terms change, we’ll point out significant changes in the app. If you keep using the app afterwards, you accept the new terms."
+      ],
+      "bullets": [],
+      "trailing": []
+    }
+  ],
+  "updatedAt": "2026-12-22"
+}
