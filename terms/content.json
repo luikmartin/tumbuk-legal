@@ -11,16 +11,14 @@
     },
     {
       "title": "2. Who can use Tumbuk",
-      "paragraphs": [
-        "You must be 18 or older to use Tumbuk. If someone under 18 uses it, their parent or legal guardian accepts these terms on their behalf and is responsible for that use."
-      ],
+      "paragraphs": ["You must be 18 or older to use Tumbuk."],
       "bullets": [],
       "trailing": []
     },
     {
       "title": "3. Not a medical device",
       "paragraphs": [
-        "Tumbuk is a personal log book. It is not a medical device or a health service. Its insights and reports are statistical patterns, counts and comparisons calculated on your device from what you record. They are not a medical assessment, they can be incomplete or wrong, and they can show patterns that are not real.",
+        "Tumbuk is a personal log book. It is not a medical device or a health service. Its insights and reports are statistical patterns, counts and comparisons calculated on your device from what you record. They are not a medical assessment, they can be incomplete or wrong, and they can show patterns that are not real. A pattern that includes a medication does not show whether that medication works or is safe.",
         "Tumbuk does not diagnose, detect, prevent or treat any condition, and nothing in it is medical advice or a treatment recommendation. Don’t start, stop or change a treatment, or delay getting care, because of the app. Talk to a qualified professional about your health. In an emergency, contact your local emergency services."
       ],
       "bullets": [],
@@ -124,5 +122,5 @@
       "trailing": []
     }
   ],
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-27"
 }

@@ -4,7 +4,7 @@
     {
       "title": "1. Summary",
       "paragraphs": [
-        "Tumbuk is a health diary that keeps everything you record on your device. It has no accounts, ads or analytics, and we never receive your entries. Tumbuk is made by Martin Luik (“Luiksapps”, “we”) in Estonia, who is responsible for the data described here. This policy covers the Tumbuk app for iOS and Android."
+        "Tumbuk is a health diary that keeps everything you record on your device. It has no accounts or ads and doesn’t track how you use the app, and we never receive your entries. Tumbuk is made by Martin Luik (“Luiksapps”, “we”) in Estonia, who is responsible for the data described here. This policy covers the Tumbuk app for iOS and Android."
       ],
       "bullets": [],
       "trailing": []
@@ -40,7 +40,7 @@
       "bullets": [
         {
           "emphasis": "App updates (Expo):",
-          "text": "each time the app opens, it checks for an update. The request includes a random ID created for this installation, the platform, the app version and the update channel"
+          "text": "each time the app opens, it checks for an update. The request includes a random ID created for this installation, the platform, the app version and the update channel. If the app crashed while opening, the next check also includes the error message and the ID of any update that failed"
         },
         {
           "emphasis": "Policy and terms (GitHub Pages):",
@@ -56,7 +56,11 @@
         },
         {
           "emphasis": "Error reports (Sentry):",
-          "text": "store versions of the app send a report when the app crashes or an error occurs. A report contains the error, the app version, the operating system, the device model and technical details such as memory and storage. The app removes console output and database values before sending, so your entries are not included"
+          "text": "store versions of the app send a report when the app crashes or an error occurs. A report contains the error, a random ID created for this installation, the app version, the operating system, the device model and technical details such as memory and storage. The app removes console output and database values before sending, so your entries are not included"
+        },
+        {
+          "emphasis": "Emails to us:",
+          "text": "if you use Send feedback, your own email app opens with the app version, update ID and operating system filled in, and you can remove them. We receive your email address and what you write, and use them only to answer you and fix problems"
         },
         {
           "emphasis": "Files you share:",
@@ -70,7 +74,7 @@
     {
       "title": "4. How we use the data",
       "paragraphs": [
-        "We use this technical data only to deliver app updates, provide the Premium you bought, and find and fix problems in the app, whether we notice them ourselves or they are reported to us. The legal basis is our contract with you and our legitimate interest in keeping the app working. We don’t sell or share the data, use it for advertising, build profiles or try to identify you."
+        "We use this technical data only to deliver app updates, provide the Premium you bought, find and fix problems in the app, whether we notice them ourselves or they are reported to us, and see overall numbers, such as sales, subscriptions and how many installations an error affects. The legal basis is our contract with you and our legitimate interest in keeping the app working. We don’t sell or share the data, use it for advertising, build profiles or try to identify you."
       ],
       "bullets": [],
       "trailing": []
@@ -107,7 +111,7 @@
     {
       "title": "7. Children",
       "paragraphs": [
-        "Tumbuk is for people 18 and older. If someone under 18 uses it, their parent or legal guardian is responsible for that use. If you believe a child is using Tumbuk, email us."
+        "Tumbuk is for people 18 and older and is not intended for children. If you believe someone under 18 is using Tumbuk, email us."
       ],
       "bullets": [],
       "trailing": []
@@ -129,5 +133,5 @@
       "trailing": []
     }
   ],
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-27"
 }
